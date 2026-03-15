@@ -1,0 +1,288 @@
+[
+   {
+      "user": "root",
+      "uid": "0",
+      "prigroup": [
+         "root",
+         "0"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "daemon",
+      "uid": "1",
+      "prigroup": [
+         "daemon",
+         "1"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "bin",
+      "uid": "2",
+      "prigroup": [
+         "bin",
+         "2"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "sys",
+      "uid": "3",
+      "prigroup": [
+         "sys",
+         "3"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "sync",
+      "uid": "4",
+      "prigroup": [
+         "nogroup",
+         "65534"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "games",
+      "uid": "5",
+      "prigroup": [
+         "games",
+         "60"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "man",
+      "uid": "6",
+      "prigroup": [
+         "man",
+         "12"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "lp",
+      "uid": "7",
+      "prigroup": [
+         "lp",
+         "7"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "mail",
+      "uid": "8",
+      "prigroup": [
+         "mail",
+         "8"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "news",
+      "uid": "9",
+      "prigroup": [
+         "news",
+         "9"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "uucp",
+      "uid": "10",
+      "prigroup": [
+         "uucp",
+         "10"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "proxy",
+      "uid": "13",
+      "prigroup": [
+         "proxy",
+         "13"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "www-data",
+      "uid": "33",
+      "prigroup": [
+         "www-data",
+         "33"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "backup",
+      "uid": "34",
+      "prigroup": [
+         "backup",
+         "34"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "list",
+      "uid": "38",
+      "prigroup": [
+         "list",
+         "38"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "irc",
+      "uid": "39",
+      "prigroup": [
+         "irc",
+         "39"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "_apt",
+      "uid": "42",
+      "prigroup": [
+         "nogroup",
+         "65534"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "nobody",
+      "uid": "65534",
+      "prigroup": [
+         "nogroup",
+         "65534"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "systemd-network",
+      "uid": "998",
+      "prigroup": [
+         "systemd-network",
+         "998"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "systemd-timesync",
+      "uid": "996",
+      "prigroup": [
+         "systemd-timesync",
+         "996"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "dhcpcd",
+      "uid": "100",
+      "prigroup": [
+         "nogroup",
+         "65534"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "messagebus",
+      "uid": "101",
+      "prigroup": [
+         "messagebus",
+         "101"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "syslog",
+      "uid": "102",
+      "prigroup": [
+         "syslog",
+         "102"
+      ],
+      "secgroup": [
+         [
+            "adm",
+            "4"
+         ]
+      ]
+   },
+   {
+      "user": "systemd-resolve",
+      "uid": "991",
+      "prigroup": [
+         "systemd-resolve",
+         "991"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "uuidd",
+      "uid": "103",
+      "prigroup": [
+         "uuidd",
+         "103"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "landscape",
+      "uid": "104",
+      "prigroup": [
+         "landscape",
+         "105"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "polkitd",
+      "uid": "990",
+      "prigroup": [
+         "polkitd",
+         "990"
+      ],
+      "secgroup": []
+   },
+   {
+      "user": "ruben",
+      "uid": "1000",
+      "prigroup": [
+         "ruben",
+         "1000"
+      ],
+      "secgroup": [
+         [
+            "adm",
+            "4"
+         ],
+         [
+            "cdrom",
+            "24"
+         ],
+         [
+            "sudo",
+            "27"
+         ],
+         [
+            "dip",
+            "30"
+         ],
+         [
+            "plugdev",
+            "46"
+         ],
+         [
+            "users",
+            "100"
+         ],
+         [
+            "docker",
+            "1001"
+         ]
+      ]
+   }
+]

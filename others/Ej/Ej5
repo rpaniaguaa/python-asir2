@@ -1,0 +1,9 @@
+lista = ['amortiguador','hélicee','esternocleomastoideo','avatar']
+max=0
+palabra=''
+for i in range(len(lista)):
+    if len(lista[i]) > max:
+        max=len(lista[i])
+        palabra=lista[i]
+
+print(f"La palabra más larga es {palabra} con {max} caracteres")
